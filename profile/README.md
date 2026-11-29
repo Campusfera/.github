@@ -1,7 +1,7 @@
 <p align="center">
   <a href="https://campusfera.com/">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/campusfera-logo-oscuro.svg" />
+      <source media="(prefers-color-scheme: dark)" srcset="assets/campusfera-logo-blanco.svg" />
       <img src="assets/campusfera-logo.svg" alt="Campusfera" width="480" />
     </picture>
   </a>
