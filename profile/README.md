@@ -1,5 +1,10 @@
 <p align="center">
-  <a href="https://campusfera.com/"><img src="assets/campusfera-banner.jpg" alt="Campusfera" width="100%" /></a>
+  <a href="https://campusfera.com/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/campusfera-logo-oscuro.svg" />
+      <img src="assets/campusfera-logo.svg" alt="Campusfera" width="480" />
+    </picture>
+  </a>
 </p>
 
 <h2 align="center">Learn from anyone. Teach what you know.</h2>
