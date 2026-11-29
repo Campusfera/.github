@@ -8,4 +8,4 @@
   Create your own campus and explore what others are teaching in theirs.
 </p>
 
-<p align="center"><a href="https://campusfera.com/">campusfera.com</a> · Coming soon</p>
+<p align="center"><a href="https://campusfera.com/">campusfera.com</a></p>
