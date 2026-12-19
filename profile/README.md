@@ -7,10 +7,10 @@
   </a>
 </p>
 
-<h2 align="center">Learn from anyone. Teach what you know.</h2>
+<h2 align="center">The world is your campus.</h2>
 
 <p align="center">
-  Create your own campus and explore what others are teaching in theirs.
+  Educators, creators, and organizations use Campusfera to build virtual campuses and share courses with their communities.
 </p>
 
-<p align="center"><a href="https://campusfera.com/">campusfera.com</a></p>
+<p align="center"><a href="https://campusfera.com/">campusfera.com</a> · <a href="https://studio.campusfera.com/">Campusfera Studio</a></p>
